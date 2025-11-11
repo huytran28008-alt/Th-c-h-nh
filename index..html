@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Giới thiệu bản thân - Trần Minh Huy</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #e6f0ff, #f2f7fa);
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      background: #ffffff;
+      margin: 50px auto;
+      padding: 30px 40px;
+      border-radius: 18px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.08);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Hoa văn nền nhẹ */
+    .container::before, .container::after {
+      content: "";
+      position: absolute;
+      width: 160px;
+      height: 160px;
+      background: radial-gradient(circle, #dce7f7 20%, transparent 20%);
+      background-size: 22px 22px;
+      opacity: 0.35;
+      z-index: 0;
+    }
+    .container::before { top: -25px; left: -25px; }
+    .container::after { bottom: -25px; right: -25px; transform: rotate(180deg); }
+
+    h1 {
+      text-align: center;
+      color: #1b4d89;
+      font-size: 2.4em;
+      animation: moveText 4s infinite ease-in-out;
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes moveText {
+      0%, 100% { transform: translateY(0); color: #1b4d89; }
+      50% { transform: translateY(-8px); color: #3a6ea5; }
+    }
+
+    .avatar {
+      text-align: center;
+      margin: 20px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .avatar img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #1b4d89;
+      object-fit: cover;
+    }
+
+    .ten {
+      text-align: center;
+      font-size: 1.3em;
+      color: #1b4d89;
+      font-weight: bold;
+      margin-top: 6px;
+      letter-spacing: 1px;
+    }
+
+    h2 {
+      color: #2e6da4;
+      border-left: 5px solid #2e6da4;
+      padding-left: 10px;
+      margin-top: 25px;
+    }
+
+    p, li {
+      line-height: 1.7;
+      color: #333;
+      font-size: 1.05em;
+    }
+
+    ul {
+      margin-left: 25px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #666;
+      font-size: 0.9em;
+    }
+
+    .highlight {
+      color: #1b4d89;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Giới thiệu bản thân</h1>
+
+    <div class="avatar">
+      <img src="https://scontent.fvca1-2.fna.fbcdn.net/v/t39.30808-6/561744443_122177014628560596_8029710491213565844_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_ohc=gximy5ayHVEQ7kNvwElnUXl&_nc_oc=AdkqngjJiKGrSROxM9xE41s9eZKW5kYTte9RW5CB16k05Dh2wBG_-pWBixdxG5jY9Io&_nc_zt=23&_nc_ht=scontent.fvca1-2.fna&_nc_gid=GupxwmBY4NwnfQ0LxZyEOw&oh=00_AfhYN8U8D0LRqTPAikpEzoNXwU_4Ln03yLdRCm52kvY9nw&oe=69188363" alt="Ảnh cá nhân">
+      <div class="ten">Minh Huy</div>
+    </div>
+
+    <h2>Thông tin cá nhân</h2>
+    <p><strong>Họ và tên:</strong> Trần Minh Huy</p>
+    <p><strong>Lớp:</strong> 12A3</p>
+    <p><strong>Trường:</strong> THPT Mai Thanh Thế</p>
+    <p><strong>Ngày sinh:</strong> 02/08/2008</p>
+    <p><strong>Nơi ở hiện tại:</strong> Số 11, Đường Nguyễn Trãi, Khóm 3, Phường Ngã Năm, thành phố Cần Thơ</p>
+    <p><strong>Số điện thoại:</strong> 0353 595 660</p>
+
+    <h2>Đôi nét về bản thân</h2>
+    <p>Xin chào! Tôi là <span class="highlight">Trần Minh Huy</span>, hiện đang là học sinh lớp 12A3, trường THPT Mai Thanh Thế. 
+    Tôi sinh ra và lớn lên tại tỉnh Sóc Trăng cũ, nay là phường Ngã Năm, tỉnh Cần Thơ.</p>
+
+    <p>Trong suốt quá trình học tập, tôi đã trải qua nhiều năm tháng ý nghĩa cùng thầy cô và bạn bè tại các lớp:</p>
+    <ul>
+      <li>1E, 2B, 3A, 4A, 5A, 6A4, 7A3, 8A2, 9A2, 10A2, 11A2 và hiện nay là 12A3.</li>
+    </ul>
+
+    <p>Tôi luôn cố gắng học tập, rèn luyện và hoàn thiện bản thân để hướng tới những mục tiêu cao hơn trong tương lai.</p>
+
+    <h2>Sở thích cá nhân</h2>
+    <p>Tôi có niềm yêu thích đặc biệt với môn <strong>bóng chuyền</strong>. Đây là môn thể thao giúp tôi rèn luyện sức khỏe, tinh thần đồng đội và khả năng phối hợp trong tập thể.</p>
+
+    <p>Ngoài ra, tôi cũng yêu thích nghe nhạc và xem phim — những hoạt động giúp tôi thư giãn sau giờ học, đồng thời mở rộng cảm xúc và học hỏi thêm nhiều điều thú vị trong cuộc sống.</p>
+      <video src="C:\/Bai1.mp4" controls autoplay></video>
+    <h2>Định hướng tương lai</h2>
+    <p>Trong tương lai, tôi đặt mục tiêu thi đậu vào <strong>Trường Sĩ quan Công binh</strong> để được học tập, rèn luyện và trưởng thành trong môi trường quân đội. 
+    Tôi mong muốn được trở thành một quân nhân thực thụ, có bản lĩnh, kỷ luật và tinh thần cống hiến vì Tổ quốc.</p>
+
+    <p>Bên cạnh đó, tôi sẽ không ngừng nỗ lực học tập, rèn luyện thể chất và trau dồi phẩm chất đạo đức, nhằm xứng đáng với ước mơ và con đường mà mình đã lựa chọn.</p>
+
+    <h2>Lời kết</h2>
+    <p>Tôi tin rằng ý chí, sự nỗ lực và tinh thần kỷ luật sẽ là nền tảng vững chắc giúp tôi thực hiện được mục tiêu của mình.
+    Trên chặng đường phía trước, tôi sẽ không ngừng học hỏi và rèn luyện để xứng đáng trở thành một quân nhân trong Quân đội nhân dân Việt Nam, góp phần bảo vệ và xây dựng Tổ quốc.</p>
+
+    <p>Xin gửi lời cảm ơn chân thành đến thầy cô, gia đình và bạn bè – những người đã luôn đồng hành, hỗ trợ và tin tưởng tôi trong suốt quá trình học tập. 
+    Kính chúc mọi người sức khỏe và thành công trong con đường phía trước.</p>
+
+<a href="https://xitrumcute.github.io/page12a3/index.html">12A3</a>
+
+    <footer>© 2025 – Trần Minh Huy 12A3</footer>
+  </div>
+</body>
+</html>
